@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEON BASTION — defend the core</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #05060f; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: "Segoe UI", system-ui, sans-serif; }
+  #wrap { position: relative; width: min(100vw, calc(100vh * 1.5)); aspect-ratio: 3 / 2; }
+  canvas { width: 100%; height: 100%; display: block; background: #05060f; cursor: crosshair; }
+  #hint { position: absolute; left: 0; right: 0; bottom: 6px; text-align: center; color: #5f6b8a; font-size: 11px; letter-spacing: .08em; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="640"></canvas>
+  <div id="hint">NEON BASTION &middot; WASD move &middot; mouse aim &middot; hold click / space to fire &middot; P pause &middot; M mute</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
